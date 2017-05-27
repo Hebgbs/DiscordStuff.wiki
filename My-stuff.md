@@ -1,6 +1,7 @@
 Since there is a lot of crap in this repository, here's the run-down of all the files herein, which I will append onto as time goes on;
 
 ###Directories
+
 _Fonts_
 Directory where all of my font themes go. Most of them import the file `triple_font_min.css` which is the _absolute minimum code_ for them to function.
 
@@ -14,6 +15,7 @@ _Themes_
 Personal derivatives with my name attached to them. I try to keep credit in the meta as much as possible while crediting myself for the (usually insignificant) changes I make.
 
 ###Works
+
 _Anything beginning with `clearvision`_
 Beta work. Don't mind this stuff, it's usually incomplete or in flux, compared to the works in Zerthox's repo. Check his mod directory, and view the wiki for work I am credited for.
 
@@ -23,6 +25,7 @@ I'm too lazy (and too committed to polluting the root folder at this point) to d
 The "Material" versino is for Beard's Material Theme, and the "ClearVision" version is for the ClearVision theme.
 
 ###Other files
+
 _`Server_Grid_Plus.theme.css`_
 An enhancement of Jiiks' previous work. Another Discord user named **Mc_Fow1er** is also working on this but his version is not live yet. Sorry man. :P
 
