@@ -1,6 +1,6 @@
 ## Enabling video chat
 
-### Reemmbeer that hige-ass update you all received?
+### Remember that huge-ass update you all received?
 Yeah, that was the video chat update, but it was only enabled under one of three circumstances;
 
 * Give $5 mo. / $50 yr. for Discord Nitro
