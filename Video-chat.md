@@ -45,4 +45,4 @@ However there is a fourth way, and that is to... just enable it. But you need to
 * Scroll to Video Calling, select User, and Treatment 1
 * Restart Discord
 
-If successful, a new change log will appear congratulation you for being selected to participate in the video chatting beta. _Enjoy._
+If successful, a new change log will appear congratulating you for being selected to participate in the video chatting beta. _Enjoy._
