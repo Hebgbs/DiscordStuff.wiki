@@ -1,6 +1,6 @@
-##Enabling video chat
+## Enabling video chat
 
-###Reemmbeer that hige-ass update you all received?
+### Reemmbeer that hige-ass update you all received?
 Yeah, that was the video chat update, but it was only enabled under one of three circumstances;
 
 * Give $5 mo. / $50 yr. for Discord Nitro
@@ -9,7 +9,7 @@ Yeah, that was the video chat update, but it was only enabled under one of three
 
 However there is a fourth way, and that is to... just enable it. But you need to access Discord Experiments first, which is what the two sections below will help you do. It would also help if you disabled hiding of known file extensions in Explorer; Google that.
 
-###The easy hack-free way
+### The easy hack-free way
 
 * Get BetterDiscord from http://betterdiscord.net
  * You will need to extract the archive for installation on Windows
